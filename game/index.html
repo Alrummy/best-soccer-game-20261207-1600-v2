@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbour Lights Derby</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #06090c;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #pitch {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #070d12;
+    box-shadow: 0 26px 90px rgba(0, 0, 0, 0.75);
+    touch-action: none;
+    cursor: crosshair;
+  }
+  #err {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 8px 12px;
+    background: #7a1f13;
+    color: #fff;
+    font: 13px/1.4 monospace;
+    z-index: 9;
+  }
+  noscript {
+    color: #f4eeda;
+    font: 14px/1.5 sans-serif;
+  }
+</style>
+</head>
+<body>
+  <canvas id="pitch" width="1280" height="720" aria-label="Harbour Lights Derby: a five-a-side football match on a painted pitch"></canvas>
+  <div id="err" role="alert"></div>
+  <noscript>Harbour Lights Derby needs JavaScript enabled.</noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
