@@ -24,6 +24,9 @@ export const CFG = {
   mono: '"Consolas", "Courier New", monospace',
 };
 
+// Pitch geometry in canvas pixels: the touchline rectangle the 1040x504 field is drawn inside,
+// with its centre used for kick-offs and the halfway line. Keep these in step with the markings
+// drawn by the renderer — the simulation places players and the ball from the same numbers.
 export const PITCH = {
   left: 120,
   top: 132,
